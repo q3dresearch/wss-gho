@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hwf-0018,https://ghoapi.azureedge.net/api/HWF_0018?$top=1000,2026-12-05T11:05:34Z,200,application/json,167991,6339c8fab944f3a6f9c616bccd5c1448c750d21bb952261b0d546b12974fcebd,,,unchanged,raw/who.gho.hwf-0018/2026/10/20261005T093836Z-4f0c48f022a0.json.gz,,

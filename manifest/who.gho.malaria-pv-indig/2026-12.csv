@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-pv-indig,https://ghoapi.azureedge.net/api/MALARIA_PV_INDIG?$top=1000,2026-12-05T11:06:28Z,200,application/json,355453,0f16ba642c9bba7b188e858a85640e37ffb3a716f18863757dea015727399146,,,unchanged,raw/who.gho.malaria-pv-indig/2026/10/20261005T093532Z-2c4dc873953c.json.gz,,

@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.physicalactivity-region,https://ghoapi.azureedge.net/api/PHYSICALACTIVITY_REGION?$top=1000,2026-12-05T11:06:37Z,200,application/json,73581,8031f580b5343f57bc3e89890e4267021d9bb790881590aa234550c62a7095c9,,,unchanged,raw/who.gho.physicalactivity-region/2026/10/20261005T093319Z-f19face0630b.json.gz,,

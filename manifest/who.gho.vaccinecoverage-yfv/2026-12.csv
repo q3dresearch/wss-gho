@@ -1,0 +1,3 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.vaccinecoverage-yfv,https://ghoapi.azureedge.net/api/VACCINECOVERAGE_YFV?$top=1000,2026-12-05T11:16:31Z,200,application/json,560816,b7a7daf48821e47a6cc5d759f6f9403baff30ac5df366c230b4d9730e5d20682,,,unchanged,raw/who.gho.vaccinecoverage-yfv/2026/10/20261005T094152Z-de46cf5b7f46.json.gz,,
+who.gho.vaccinecoverage-yfv,https://ghoapi.azureedge.net/api/VACCINECOVERAGE_YFV?$top=1000&$skip=1000,2026-12-05T11:16:35Z,200,application/json,170035,79315a7985585d05f5e085e22a66e412a1f9c9d4b651e3d3789996195ea11e08,,,unchanged,raw/who.gho.vaccinecoverage-yfv/2026/10/20261005T094155Z-b125c0ab6032.json.gz,,

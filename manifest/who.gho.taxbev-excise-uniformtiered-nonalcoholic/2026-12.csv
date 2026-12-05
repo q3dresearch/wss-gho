@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-excise-uniformtiered-nonalcoholic,https://ghoapi.azureedge.net/api/TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC?$top=1000,2026-12-05T11:12:06Z,200,application/json,119513,4f9c31d9d80e2489f371ea92466d26d99a6b464ffde47d9981003b1837f17a2f,,,unchanged,raw/who.gho.taxbev-excise-uniformtiered-nonalcoholic/2026/10/20261005T094044Z-444603504344.json.gz,,

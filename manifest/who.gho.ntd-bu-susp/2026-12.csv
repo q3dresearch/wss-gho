@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-bu-susp,https://ghoapi.azureedge.net/api/NTD_BU_SUSP?$top=1000,2026-12-05T11:13:16Z,200,application/json,435979,1a106c7c677557b490e118980c61460cbd9fde8d1e0191c2ef8b9f3c9751064e,,,changed,raw/who.gho.ntd-bu-susp/2026/12/20261205T111316Z-1a106c7c6775.json.gz,,

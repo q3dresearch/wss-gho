@@ -1,0 +1,4 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.sdgodaws,https://ghoapi.azureedge.net/api/SDGODAWS?$top=1000,2026-12-05T11:02:01Z,200,application/json,554499,692dd29abcad9134233f41d539099e7151fa7cdb2a6ce51b540dadcd23d51560,,,unchanged,raw/who.gho.sdgodaws/2026/10/20261005T093247Z-d6bd2bc3f6b9.json.gz,,
+who.gho.sdgodaws,https://ghoapi.azureedge.net/api/SDGODAWS?$top=1000&$skip=1000,2026-12-05T11:02:04Z,200,application/json,555482,a828981c1ff7897229f05907ae426374d6d4d1d8ba9d26bb7ca89c89eba000fa,,,unchanged,raw/who.gho.sdgodaws/2026/10/20261005T093251Z-0508ed9fc6a6.json.gz,,
+who.gho.sdgodaws,https://ghoapi.azureedge.net/api/SDGODAWS?$top=1000&$skip=2000,2026-12-05T11:02:08Z,200,application/json,104955,c5dcd62c91fff0fcfcd6007210560c77a000b99a2962408ceac63801c4d81d25,,,unchanged,raw/who.gho.sdgodaws/2026/10/20261005T093306Z-1dce1807115a.json.gz,,

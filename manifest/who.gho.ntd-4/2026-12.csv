@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-4,https://ghoapi.azureedge.net/api/NTD_4?$top=1000,2026-12-05T11:09:55Z,200,application/json,468811,fee092b4800504bffa3e58fa60efc9f7f396ac20eea914370e7f37d9e04ee9e0,,,unchanged,raw/who.gho.ntd-4/2026/10/20261005T093727Z-4023c89c23cb.json.gz,,

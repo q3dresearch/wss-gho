@@ -1,0 +1,3 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-leishvnum,https://ghoapi.azureedge.net/api/NTD_LEISHVNUM?$top=1000,2026-12-05T11:09:32Z,200,application/json,554818,8280c8af501fe06103136abfb756208659432371bfdaf2172e03147b030e2358,,,changed,raw/who.gho.ntd-leishvnum/2026/12/20261205T110932Z-8280c8af501f.json.gz,,
+who.gho.ntd-leishvnum,https://ghoapi.azureedge.net/api/NTD_LEISHVNUM?$top=1000&$skip=1000,2026-12-05T11:09:36Z,200,application/json,435419,71c55e6f09724140a2cbbef7d874596025740f151d4d3990140ad1b99bc2c7a1,,,changed,raw/who.gho.ntd-leishvnum/2026/12/20261205T110936Z-71c55e6f0972.json.gz,,

@@ -1,0 +1,3 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-suspects,https://ghoapi.azureedge.net/api/MALARIA_SUSPECTS?$top=1000,2026-12-05T11:02:58Z,200,application/json,571376,9d18b08041156e43d7a67ddf8afaec9d2ef324b13da9a337c282766178e80cc4,,,unchanged,raw/who.gho.malaria-suspects/2026/10/20261005T093001Z-b2589c0a86b4.json.gz,,
+who.gho.malaria-suspects,https://ghoapi.azureedge.net/api/MALARIA_SUSPECTS?$top=1000&$skip=1000,2026-12-05T11:03:02Z,200,application/json,3522,3ce126bcf31c63a606b808b16fb56454f3cfcfdc76e528459456571ddb5d527f,,,unchanged,raw/who.gho.malaria-suspects/2026/10/20261005T093004Z-4fac5bca439b.json.gz,,

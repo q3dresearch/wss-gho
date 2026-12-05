@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hbv-diagnosis-perinfected-per100,https://ghoapi.azureedge.net/api/HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100?$top=1000,2026-12-05T11:03:29Z,200,application/json,167050,df2d8a7016bd27ac286e4ce07d9d3fae3ee9ada8565e99dd7a8ab9d97b418c5f,,,unchanged,raw/who.gho.hepatitis-hbv-diagnosis-perinfected-per100/2026/11/20261105T095246Z-f22270ccc3dd.json.gz,,

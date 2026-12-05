@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-onchstatus,https://ghoapi.azureedge.net/api/NTD_ONCHSTATUS?$top=1000,2026-12-05T11:05:22Z,200,application/json,21253,77164cc79eb51ee3e8ed9d8c4dd08249e6fef1a9227f40e848f3f566e74f1455,,,unchanged,raw/who.gho.ntd-onchstatus/2026/11/20261105T095409Z-3b39f8a812d2.json.gz,,

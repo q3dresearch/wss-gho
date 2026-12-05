@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-abv,https://ghoapi.azureedge.net/api/TAXBEV_ABV?$top=1000,2026-12-05T11:08:41Z,200,application/json,352301,7e1266caec9f4f6319d0d38472a51856ec69c92ea0b33b445e4a99a4d3ef7820,,,unchanged,raw/who.gho.taxbev-abv/2026/10/20261005T093742Z-74118cf7c40f.json.gz,,

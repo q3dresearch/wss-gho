@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.cancersurvival-breastcancer,https://ghoapi.azureedge.net/api/CANCERSURVIVAL_BREASTCANCER?$top=1000,2026-12-05T11:05:02Z,200,application/json,124252,4ec7f2ab99885b149e8419e51f19a14ff784a98640fe7a1837adb17c88c872c4,,,unchanged,raw/who.gho.cancersurvival-breastcancer/2026/10/20261005T092858Z-11adbbe954fb.json.gz,,

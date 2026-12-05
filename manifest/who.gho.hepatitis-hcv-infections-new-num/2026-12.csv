@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hcv-infections-new-num,https://ghoapi.azureedge.net/api/HEPATITIS_HCV_INFECTIONS_NEW_NUM?$top=1000,2026-12-05T11:09:30Z,200,application/json,166994,33648eb30170d85ba112cf6ce9ad09bb4d554ebe16bb36c17bf3280a9cd90182,,,unchanged,raw/who.gho.hepatitis-hcv-infections-new-num/2026/11/20261105T094501Z-ce300ca117b0.json.gz,,

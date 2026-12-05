@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-micr-pos,https://ghoapi.azureedge.net/api/MALARIA_MICR_POS?$top=1000,2026-12-05T11:02:02Z,200,application/json,558812,48b1a0d3db65c101c5c67595e1c83fdd6593195e9a3736fbb5d3abd04c82ae0c,,,unchanged,raw/who.gho.malaria-micr-pos/2026/10/20261005T093748Z-1894e5e45042.json.gz,,

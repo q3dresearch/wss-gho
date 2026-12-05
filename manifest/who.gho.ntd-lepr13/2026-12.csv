@@ -1,0 +1,4 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-lepr13,https://ghoapi.azureedge.net/api/NTD_LEPR13?$top=1000,2026-12-05T11:09:36Z,200,application/json,552650,8f1e00c4c3cdb1a9a6c5c9197119caf5ec118c77e710495dec6e088af017869c,,,unchanged,raw/who.gho.ntd-lepr13/2026/11/20261105T095128Z-aae391495610.json.gz,,
+who.gho.ntd-lepr13,https://ghoapi.azureedge.net/api/NTD_LEPR13?$top=1000&$skip=1000,2026-12-05T11:09:39Z,200,application/json,551677,10dc11d6bf830beff2aad761e8d807e685a480abcf7404d082ac9ef2e2ce0b6e,,,unchanged,raw/who.gho.ntd-lepr13/2026/11/20261105T095132Z-4bfabc985aa3.json.gz,,
+who.gho.ntd-lepr13,https://ghoapi.azureedge.net/api/NTD_LEPR13?$top=1000&$skip=2000,2026-12-05T11:09:42Z,200,application/json,395100,809444dab7ac72da18dcda9cedb57f31745b92d53f4acc335031436789147460,,,unchanged,raw/who.gho.ntd-lepr13/2026/11/20261105T095135Z-fba52544ae22.json.gz,,

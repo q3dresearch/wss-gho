@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.trad-med-che-scheme,https://ghoapi.azureedge.net/api/TRAD_MED_CHE_SCHEME?$top=1000,2026-12-05T11:08:40Z,200,application/json,10881,2e9ef3f3399085c0f865208b37a9fe16d22395a9840d372d561a76fbe9fd68ac,,,unchanged,raw/who.gho.trad-med-che-scheme/2026/11/20261105T094658Z-07d33cb6f0d1.json.gz,,

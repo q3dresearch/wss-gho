@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.glassamc-tc,https://ghoapi.azureedge.net/api/GLASSAMC_TC?$top=1000,2026-12-05T11:05:05Z,200,application/json,337346,9f10032ebeedbfe7543156bfc58acb46e223945e9dad54ae30f7822e0b45b235,,,changed,raw/who.gho.glassamc-tc/2026/12/20261205T110505Z-9f10032ebeed.json.gz,,

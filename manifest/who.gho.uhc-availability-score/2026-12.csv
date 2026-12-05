@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.uhc-availability-score,https://ghoapi.azureedge.net/api/UHC_AVAILABILITY_SCORE?$top=1000,2026-12-05T11:10:36Z,200,application/json,115166,b5b75cb162c6dc8ce8a00be9b203fc4b22291de3e45ba8367c4741cdf29c9a25,,,unchanged,raw/who.gho.uhc-availability-score/2026/10/20261005T093342Z-0a95486c8d9e.json.gz,,

@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hcv-diagnosed-num,https://ghoapi.azureedge.net/api/HEPATITIS_HCV_DIAGNOSED_NUM?$top=1000,2026-12-05T11:06:35Z,200,application/json,326495,099def3e594f052c2f26028920ca865278b6b9a2903b2dca221799e4efabb849,,,unchanged,raw/who.gho.hepatitis-hcv-diagnosed-num/2026/11/20261105T094538Z-2212d21fccad.json.gz,,

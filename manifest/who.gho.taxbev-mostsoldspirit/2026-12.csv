@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-mostsoldspirit,https://ghoapi.azureedge.net/api/TAXBEV_MOSTSOLDSPIRIT?$top=1000,2026-12-05T11:11:55Z,200,application/json,164040,d55574a611dae985095603ac0892c628c3ad450bcb956361864addccd1afdd37,,,unchanged,raw/who.gho.taxbev-mostsoldspirit/2026/10/20261005T094326Z-f8c0eff3850f.json.gz,,

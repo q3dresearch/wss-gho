@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-rdt-pos,https://ghoapi.azureedge.net/api/MALARIA_RDT_POS?$top=1000,2026-12-05T11:07:39Z,200,application/json,491070,102feeadec377b9b4fcbbb01d5545c81ff2037f328229fe6e2781e166315758c,,,unchanged,raw/who.gho.malaria-rdt-pos/2026/10/20261005T093422Z-a783ea32daa5.json.gz,,

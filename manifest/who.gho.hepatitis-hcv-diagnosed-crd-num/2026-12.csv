@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hcv-diagnosed-crd-num,https://ghoapi.azureedge.net/api/HEPATITIS_HCV_DIAGNOSED_CRD_NUM?$top=1000,2026-12-05T11:07:18Z,200,application/json,175563,f3a2c07b980ec732611735f6b8bf85638d1f1dc19016c2f8deb1a357f5721a3a,,,unchanged,raw/who.gho.hepatitis-hcv-diagnosed-crd-num/2026/11/20261105T094535Z-4a4759d74482.json.gz,,

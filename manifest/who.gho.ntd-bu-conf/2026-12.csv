@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-bu-conf,https://ghoapi.azureedge.net/api/NTD_BU_CONF?$top=1000,2026-12-05T11:03:44Z,200,application/json,127853,d6f93ea570309f139f8f5b8f8df9d509191751669cee5aebf12e07f3ca593957,,,changed,raw/who.gho.ntd-bu-conf/2026/12/20261205T110344Z-d6f93ea57030.json.gz,,

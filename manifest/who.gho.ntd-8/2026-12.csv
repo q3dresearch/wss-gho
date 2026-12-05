@@ -1,0 +1,3 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-8,https://ghoapi.azureedge.net/api/NTD_8?$top=1000,2026-12-05T11:03:47Z,200,application/json,549628,090c576696d137801ea1c4e5e05588431cec51a75705e28a25d4d5dfd2e042a4,,,unchanged,raw/who.gho.ntd-8/2026/10/20261005T093125Z-f27f09518dde.json.gz,,
+who.gho.ntd-8,https://ghoapi.azureedge.net/api/NTD_8?$top=1000&$skip=1000,2026-12-05T11:03:50Z,200,application/json,336394,4321aeb968a80a5ff9d73ed2c667e6ba4d18d8c04a7b12867ae3f4bbdadeea68,,,unchanged,raw/who.gho.ntd-8/2026/10/20261005T093129Z-44e6a2a81205.json.gz,,

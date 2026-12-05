@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hbv-testing-anc-percent,https://ghoapi.azureedge.net/api/HEPATITIS_HBV_TESTING_ANC_PERCENT?$top=1000,2026-12-05T11:07:22Z,200,application/json,134130,98b34dcaca9c8cd24aa57ed98b8ac9d95a3ee8fc3eb1d29cc1d670ac6c726c1a,,,unchanged,raw/who.gho.hepatitis-hbv-testing-anc-percent/2026/11/20261105T094917Z-a07432d758b4.json.gz,,

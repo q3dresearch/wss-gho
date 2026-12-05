@@ -1,0 +1,4 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hwf-0021,https://ghoapi.azureedge.net/api/HWF_0021?$top=1000,2026-12-05T11:02:25Z,200,application/json,624928,a08b80d1ca82f70a9e80bd3988706276d20b15e3fdb5329d016b93b84a9b1bbb,,,unchanged,raw/who.gho.hwf-0021/2026/10/20261005T092927Z-f55f166d78d2.json.gz,,
+who.gho.hwf-0021,https://ghoapi.azureedge.net/api/HWF_0021?$top=1000&$skip=1000,2026-12-05T11:02:28Z,200,application/json,625023,dedc8c96a9ac42642b307955f8a525e8056ed86cade71ece2b335dc454793d97,,,unchanged,raw/who.gho.hwf-0021/2026/10/20261005T092936Z-4f544c31c017.json.gz,,
+who.gho.hwf-0021,https://ghoapi.azureedge.net/api/HWF_0021?$top=1000&$skip=2000,2026-12-05T11:02:32Z,200,application/json,25748,27be253a4e9e8fcb2891deb32e10330ab8e5ffbd1012b8b4738622541eebdcdf,,,unchanged,raw/who.gho.hwf-0021/2026/10/20261005T092939Z-6eff0c6720a4.json.gz,,

@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-1stline-treated,https://ghoapi.azureedge.net/api/MALARIA_1STLINE_TREATED?$top=1000,2026-12-05T11:01:58Z,200,application/json,319700,e2459f8be49c11476f1909bec3411b65280174ecc00298f4eca0ebdf94306810,,,unchanged,raw/who.gho.malaria-1stline-treated/2026/10/20261005T093745Z-57a9739ab2b9.json.gz,,

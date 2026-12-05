@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-tra5,https://ghoapi.azureedge.net/api/NTD_TRA5?$top=1000,2026-12-05T11:13:18Z,200,application/json,509959,bd66ca763dfd46e3037051b952a3eb271e7b6f0f13b136a58a0f6c8d68caf4b5,,,unchanged,raw/who.gho.ntd-tra5/2026/10/20261005T093958Z-66670db3958d.json.gz,,

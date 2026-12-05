@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hbv-treatment-perinfected-per100,https://ghoapi.azureedge.net/api/HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100?$top=1000,2026-12-05T11:05:08Z,200,application/json,163288,c4bab804c060aa85b3dd3dbd5022272181666afeb43cf90e547092fd4b341e2b,,,unchanged,raw/who.gho.hepatitis-hbv-treatment-perinfected-per100/2026/11/20261105T094601Z-8c4fc0f61fba.json.gz,,

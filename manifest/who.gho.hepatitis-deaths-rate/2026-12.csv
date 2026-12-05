@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-deaths-rate,https://ghoapi.azureedge.net/api/HEPATITIS_DEATHS_RATE?$top=1000,2026-12-05T11:09:24Z,200,application/json,171820,1c5349725940dba9bd73148913ecf50ded88203f430cfd936673132de48275e7,,,unchanged,raw/who.gho.hepatitis-deaths-rate/2026/11/20261105T094453Z-39cfbe0f1024.json.gz,,

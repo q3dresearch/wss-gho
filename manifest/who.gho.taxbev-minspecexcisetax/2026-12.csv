@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-minspecexcisetax,https://ghoapi.azureedge.net/api/TAXBEV_MINSPECEXCISETAX?$top=1000,2026-12-05T11:10:00Z,200,application/json,285809,1e4b5b17988e254067d1021aeeca3a7236b4afc8e9541c295d389cf9542e2fd8,,,unchanged,raw/who.gho.taxbev-minspecexcisetax/2026/10/20261005T093305Z-4a3fea4e4d1b.json.gz,,

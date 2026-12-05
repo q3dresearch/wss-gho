@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hcv-livingwith-num,https://ghoapi.azureedge.net/api/HEPATITIS_HCV_LIVINGWITH_NUM?$top=1000,2026-12-05T11:05:08Z,200,application/json,191802,f136f3eaef59894f546c89ace0db7821defd3c112b9d1530123290804d7ce17d,,,unchanged,raw/who.gho.hepatitis-hcv-livingwith-num/2026/11/20261105T095032Z-4367d6a5ce99.json.gz,,

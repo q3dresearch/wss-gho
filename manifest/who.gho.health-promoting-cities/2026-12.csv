@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.health-promoting-cities,https://ghoapi.azureedge.net/api/HEALTH_PROMOTING_CITIES?$top=1000,2026-12-05T11:09:23Z,200,application/json,68288,f63bbf4f6e66d72034b4be32539167d20b9148567e4fda9d5913574f732e4656,,,unchanged,raw/who.gho.health-promoting-cities/2026/10/20261005T093423Z-fa9cbb352232.json.gz,,

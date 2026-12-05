@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.ntd-leishcend,https://ghoapi.azureedge.net/api/NTD_LEISHCEND?$top=1000,2026-12-05T11:02:47Z,200,application/json,110268,e7ae8dcf3d0652db6b820ecf8961c82102eb0123a9b5580e3b7c9de6a89667fd,,,changed,raw/who.gho.ntd-leishcend/2026/12/20261205T110247Z-e7ae8dcf3d06.json.gz,,

@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.hepatitis-hcv-treatment-perdiagnosed-per100,https://ghoapi.azureedge.net/api/HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100?$top=1000,2026-12-05T11:02:22Z,200,application/json,163558,ee0b84aa65f3287aeed2ebf329a8dac684bf07a606040f47ec1f5baf61352ffd,,,unchanged,raw/who.gho.hepatitis-hcv-treatment-perdiagnosed-per100/2026/11/20261105T094506Z-898006ca4c3f.json.gz,,

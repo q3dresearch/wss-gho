@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.tobacco-mpower-m3-tobaccousesmokingschool,https://ghoapi.azureedge.net/api/TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL?$top=1000,2026-12-05T11:16:27Z,200,application/json,498816,84d55dca4b004fef4c85c0477eca6aef7f1b046d7ff85151da56f3124fb84b83,,,unchanged,raw/who.gho.tobacco-mpower-m3-tobaccousesmokingschool/2026/10/20261005T094149Z-505d3c343941.json.gz,,

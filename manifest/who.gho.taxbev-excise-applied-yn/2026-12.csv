@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-excise-applied-yn,https://ghoapi.azureedge.net/api/TAXBEV_EXCISE_APPLIED_YN?$top=1000,2026-12-05T11:08:37Z,200,application/json,232160,7c5a858379d5c2673b9786ab336d40bc4ad7eb010afc18e1068d76d57e93e63b,,,unchanged,raw/who.gho.taxbev-excise-applied-yn/2026/10/20261005T093727Z-c5644e87d1b2.json.gz,,

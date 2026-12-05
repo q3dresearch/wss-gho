@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.amr-infect-ecoli,https://ghoapi.azureedge.net/api/AMR_INFECT_ECOLI?$top=1000,2026-12-05T11:01:46Z,200,application/json,407008,3e8e6722dada9d5adcda8967c809487c5ac472d11513dde0c754585e1136dcd0,,,unchanged,raw/who.gho.amr-infect-ecoli/2026/10/20261005T092856Z-2187230bc11b.json.gz,,

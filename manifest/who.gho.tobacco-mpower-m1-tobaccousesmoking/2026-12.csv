@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.tobacco-mpower-m1-tobaccousesmoking,https://ghoapi.azureedge.net/api/TOBACCO_MPOWER_M1_TOBACCOUSESMOKING?$top=1000,2026-12-05T11:10:34Z,200,application/json,493061,c240d0cf34b70988ce999c0d5a8f6ebfe4726d7170b5c8521bd25fa1afd53482,,,unchanged,raw/who.gho.tobacco-mpower-m1-tobaccousesmoking/2026/10/20261005T093401Z-9f7297efb013.json.gz,,

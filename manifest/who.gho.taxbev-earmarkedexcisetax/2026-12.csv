@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.taxbev-earmarkedexcisetax,https://ghoapi.azureedge.net/api/TAXBEV_EARMARKEDEXCISETAX?$top=1000,2026-12-05T11:08:44Z,200,application/json,32459,8e23e9b1e94e4935e5458016c7b4ffa44e245e4cd1095c8e6ac2dd8c64da1aa6,,,unchanged,raw/who.gho.taxbev-earmarkedexcisetax/2026/10/20261005T093746Z-4aec59be6139.json.gz,,

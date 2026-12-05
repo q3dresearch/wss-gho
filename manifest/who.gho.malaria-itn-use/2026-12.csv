@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+who.gho.malaria-itn-use,https://ghoapi.azureedge.net/api/MALARIA_ITN_USE?$top=1000,2026-12-05T11:02:08Z,200,application/json,559478,7dffeac329cb95d6c7bea07e8d895798f2025f6d4ae3416975d8cce968436b94,,,unchanged,raw/who.gho.malaria-itn-use/2026/10/20261005T092923Z-f68d46345a8f.json.gz,,
